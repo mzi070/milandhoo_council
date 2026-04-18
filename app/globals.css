@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* Class-based dark mode — toggled by ThemeProvider adding .dark to <html> */
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  /* Brand palette — refined oceanic civic */
+  --color-primary:       #0c4a6e;
+  --color-primary-dark:  #082f49;
+  --color-primary-light: #0369a1;
+  --color-accent:        #059669;
+  --color-accent-dark:   #047857;
+  --color-accent-light:  #34d399;
+  --color-highlight:     #dc2626;
+  --color-highlight-dark:#b91c1c;
+
+  /* Surface */
+  --color-bg-light:     #f8fafc;
+  --color-bg-dark:      #0c1222;
+  --color-surface-dark: #131c2e;
+  --color-border-dark:  #1e293b;
+
+  /* Typography */
+  --font-sans:   var(--font-inter);
+  --font-thaana: var(--font-noto-thaana);
+}
+
+:root {
+  /* Light theme — oceanic civic palette with AA+ contrast ratios */
+  --background: #ffffff;
+  --foreground: #0b1829;   /* 18:1 on white — deep navy-black */
+  --surface:    #f0f7fd;   /* sky-blue tint, clearly distinct from white */
+  --surface-2:  #deeaf5;   /* second step, used for nested surfaces */
+  --border:     #b8d0e4;   /* visible blue-gray border (~3:1 on white) */
+  --muted:      #3d5a72;   /* 6.8:1 on white — passes WCAG AA large + AA small */
+  --card:       #ffffff;
+  --card-hover: #f4f9fd;
+  --ring:       #0c4a6e;
+}
+
+.dark {
+  /* Dark theme — deep navy palette with AA+ contrast ratios */
+  --background: #070e1c;   /* rich deep navy */
+  --foreground: #eaf1f8;   /* 17:1 on background — bright blue-white */
+  --surface:    #0e1b2e;   /* clearly distinct from background */
+  --surface-2:  #162438;   /* two-step depth */
+  --border:     #243c57;   /* visible — 4× brighter than old #1e293b */
+  --muted:      #8ab4cc;   /* 8.5:1 on background — highly readable */
+  --card:       #0f1c30;   /* distinct from background by ~8 lightness */
+  --card-hover: #172b44;
+  --ring:       #38bdf8;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Selection */
+::selection {
+  background-color: #0c4a6e;
+  color: white;
+}
+
+.dark ::selection {
+  background-color: #38bdf8;
+  color: #070e1c;
+}
+
+/* Focus ring utility */
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 2px var(--background), 0 0 0 4px var(--ring);
+  border-radius: 0.75rem;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #a8c0d4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7aa0ba; }
+.dark ::-webkit-scrollbar-thumb { background: #243c57; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #2f5070; }
+
+/* Glass effect utility */
+.glass {
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+}
+.dark .glass {
+  background: rgba(7, 14, 28, 0.84);
+}
+
+/* Card hover lift */
+.card-lift {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(12, 74, 110, 0.12);
+}
+.dark .card-lift:hover {
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.55);
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #0c4a6e 0%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.dark .gradient-text {
+  background: linear-gradient(135deg, #38bdf8 0%, #34d399 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Mesh gradient background */
+.mesh-gradient {
+  background:
+    radial-gradient(at 27% 37%, #0a5a44 0px, transparent 50%),
+    radial-gradient(at 97% 21%, #0c4a6e 0px, transparent 50%),
+    radial-gradient(at 52% 99%, #07162a 0px, transparent 50%),
+    radial-gradient(at 10% 29%, #0e4a7a 0px, transparent 50%),
+    radial-gradient(at 97% 96%, #064a38 0px, transparent 50%),
+    radial-gradient(at 33% 50%, #07162a 0px, transparent 50%),
+    radial-gradient(at 79% 53%, #0c4a6e 0px, transparent 50%);
+  background-color: #070e1c;
+}
+
+/* Section divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--border), transparent);
+}
+

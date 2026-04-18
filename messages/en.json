@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "Milandhoo Island Council",
+    "description": "Official website of Milandhoo Island Council, Shaviyani Atoll, Republic of Maldives.",
+    "home_description": "Official website of Milandhoo Island Council — serving the most populous island in Shaviyani Atoll, Republic of Maldives."
+  },
+  "nav": {
+    "home": "Home",
+    "council": "Council",
+    "services": "Services",
+    "events": "Events",
+    "contact": "Contact Us",
+    "language": "ދިވެހި",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu",
+    "toggle_dark": "Toggle dark mode",
+    "search": "Search",
+    "search_placeholder": "Search news, services, announcements…",
+    "no_results": "No results found"
+  },
+  "hero": {
+    "island_name_dv": "މިލަންދޫ",
+    "island_name_en": "Milandhoo",
+    "atoll": "Shaviyani Atoll · ށ. އަތޮޅު",
+    "tagline": "The Heart of Shaviyani Atoll",
+    "subtitle": "Official website of Milandhoo Island Council — serving the most populous island in Shaviyani Atoll, Republic of Maldives.",
+    "cta_services": "Our Services",
+    "cta_contact": "Contact Us"
+  },
+  "stats": {
+    "population": "Population",
+    "population_value": "2,094",
+    "area": "Island Area",
+    "area_value": "126 ha",
+    "distance": "From Malé",
+    "distance_value": "235 km",
+    "since": "Inhabited Since",
+    "since_value": "2005"
+  },
+  "quickLinks": {
+    "title": "Quick Access",
+    "news": "News & Press",
+    "jobs": "Jobs",
+    "bids": "Bids & Tenders",
+    "map": "Island Map",
+    "resolutions": "Council Resolutions",
+    "involvement": "Citizen Involvement"
+  },
+  "sections": {
+    "news": {
+      "title": "News & Press Release",
+      "viewAll": "View All News"
+    },
+    "events": {
+      "title": "Upcoming Events",
+      "viewAll": "View All Events"
+    },
+    "announcements": {
+      "title": "Announcements",
+      "viewAll": "View All Announcements"
+    }
+  },
+  "council": {
+    "title": "Council",
+    "subtitle": "Governing and serving the community of Milandhoo Island",
+    "members_title": "Council Members",
+    "president_role": "Council President",
+    "councillor_role": "Councillor",
+    "sections": {
+      "committees": {
+        "title": "Council Committees",
+        "desc": "Information about Council Committees and their mandates."
+      },
+      "meetings": {
+        "title": "General Meetings",
+        "desc": "Council meetings, minutes, and council decisions."
+      },
+      "women": {
+        "title": "Women's Development Committee",
+        "desc": "Members and activities of the Women's Development Committee."
+      },
+      "involvement": {
+        "title": "Citizen Involvement",
+        "desc": "Seeking opinions, consultations, and advice from the community."
+      },
+      "secretariat": {
+        "title": "The Secretariat",
+        "desc": "Administrative structure and administrative leaders of the Council."
+      },
+      "plans": {
+        "title": "Strategy, Plans & Policies",
+        "desc": "Long-term and short-term plans developed by the Council."
+      },
+      "projects": {
+        "title": "Projects & Programs",
+        "desc": "Projects and programs currently being carried out in Milandhoo."
+      },
+      "reports": {
+        "title": "Reports & Information",
+        "desc": "Various reports and statistics compiled by the Council."
+      },
+      "regulations": {
+        "title": "Policies & Regulations",
+        "desc": "Policies and procedures followed by the office."
+      },
+      "rti": {
+        "title": "Right to Information",
+        "desc": "Information published under the Right to Information Act."
+      }
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Public services provided by Milandhoo Island Council",
+    "items": {
+      "registration": {
+        "title": "Registration & Permits",
+        "desc": "Birth registration, ID card, transport, land-related services and business permits."
+      },
+      "business": {
+        "title": "Business & Economy",
+        "desc": "Business registration, economic support and commercial services."
+      },
+      "parks": {
+        "title": "Parks & Recreation",
+        "desc": "Parks, recreation grounds, community spaces and leisure facilities."
+      },
+      "harbour": {
+        "title": "Harbour & Roads",
+        "desc": "Harbour, road maintenance and island infrastructure services."
+      },
+      "health": {
+        "title": "Community Health & Safety",
+        "desc": "Community health programs, public safety and emergency services."
+      },
+      "mosque": {
+        "title": "Mosque & Religious Services",
+        "desc": "Services related to mosques, Islamic activities and religious affairs."
+      },
+      "map": {
+        "title": "Island Map",
+        "desc": "Geographic information, satellite imagery and drone maps of Milandhoo."
+      },
+      "boat": {
+        "title": "Boat Tracker",
+        "desc": "Live information about boats travelling to and from Milandhoo."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with the Milandhoo Island Council Secretariat",
+    "form": {
+      "title": "Send us a Message",
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "name_placeholder": "Enter your full name",
+      "email_placeholder": "Enter your email address",
+      "subject_placeholder": "What is this regarding?",
+      "message_placeholder": "Enter your message here…"
+    },
+    "info": {
+      "title": "Contact Information",
+      "address_label": "Address",
+      "address": "Milandhoo Island Council, Milandhoo, Shaviyani Atoll, Republic of Maldives",
+      "phone_label": "Phone",
+      "phone": "+960 654-XXXX",
+      "email_label": "Email",
+      "email": "info@milandhoo.gov.mv",
+      "hours_label": "Office Hours",
+      "hours": "Sunday – Thursday: 8:00 AM – 2:00 PM"
+    }
+  },
+  "footer": {
+    "tagline": "Serving the community of Milandhoo Island, Shaviyani Atoll, Republic of Maldives.",
+    "secretariat": "Secretariat of Milandhoo Island Council",
+    "quick_links": "Quick Links",
+    "contact_us": "Contact",
+    "address": "Milandhoo, Shaviyani Atoll, Maldives",
+    "phone": "+960 654-XXXX",
+    "email": "info@milandhoo.gov.mv",
+    "coordinates": "6°17′05″N 73°14′36″E",
+    "atoll_code": "Atoll Code: C (ށ)",
+    "rights": "© 2026 Milandhoo Island Council. All rights reserved.",
+    "follow": "Follow Us"
+  },
+  "common": {
+    "read_more": "Read More",
+    "view_all": "View All",
+    "open": "Open",
+    "closed": "Closed",
+    "loading": "Loading…",
+    "type_bid": "Bid",
+    "type_job": "Job",
+    "type_general": "General",
+    "status_open": "Open",
+    "status_closed": "Closed",
+    "ongoing": "Ongoing"
+  }
+}
